@@ -1,0 +1,45 @@
+{
+  "players": {
+    "AQ105992": {
+      "id": "AQ105992",
+      "nickname": "uzpirton",
+      "createdAt": 1796999989754,
+      "lastSeenAt": 1797003326455,
+      "appearance": {
+        "gender": "male",
+        "hairStyle": "short_wave",
+        "hairColor": "#241811",
+        "faceVariant": "warm",
+        "eyeColor": "#2b6cb0",
+        "skinTone": "#e0b08c",
+        "shirtStyle": "field_jacket",
+        "shirtColor": "#1d4e6b",
+        "pantsColor": "#293545",
+        "shoeColor": "#d97706",
+        "accessory": "aquapack",
+        "accentColor": "#38bdf8"
+      },
+      "progress": {
+        "coins": 10,
+        "totalLitersPoured": 5.37,
+        "xp": 6,
+        "level": 1,
+        "equippedBucketId": "bucket_5",
+        "ownedBuckets": [
+          "bucket_5"
+        ],
+        "ownedPumps": [],
+        "ownedTransports": [],
+        "tankLevel": 1,
+        "aquariumLiters": 5.37,
+        "fishCounts": {},
+        "ownedDecor": [],
+        "vsWins": 0,
+        "vsMatches": 0
+      },
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": []
+    }
+  }
+}
